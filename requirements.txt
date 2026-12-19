@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy
+pyarrow
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+pymc>=5
+arviz
+bambi
+lightgbm
+jupyterlab

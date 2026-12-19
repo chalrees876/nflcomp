@@ -1,0 +1,8 @@
+.venv/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.parquet
+data/
+# keep data out of git: it is large and belongs to the competition
